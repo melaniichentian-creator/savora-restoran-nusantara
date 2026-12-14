@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAVORA - Restoran Nusantara</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+    }
+  </style>
+</head>
+
+<body class="bg-amber-50 text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-amber-950 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-5 py-4 flex justify-between items-center">
+
+      <!-- LOGO -->
+      <a href="index.html"
+        class="text-xl sm:text-2xl font-bold shrink-0">
+        SAVORA
+      </a>
+
+      <!-- MENU NAVIGASI -->
+      <div class="flex flex-row items-center gap-3 sm:gap-5 text-sm sm:text-base">
+
+        <a href="index.html"
+          class="hover:text-yellow-300">
+          Beranda
+        </a>
+
+        <a href="menu.html"
+          class="hover:text-yellow-300">
+          Menu
+        </a>
+
+        <a href="tentang.html"
+          class="hover:text-yellow-300">
+          Tentang
+        </a>
+
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section
+    class="min-h-[480px] md:min-h-[580px] flex items-center justify-center text-center text-white px-5"
+    style="background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('img/beranda makanan.jpeg') center/cover;">
+
+    <div class="max-w-3xl mx-auto">
+
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-5">
+        Selamat Datang di SAVORA
+      </h1>
+
+      <p class="text-base sm:text-lg md:text-xl mb-8">
+        Nikmati kelezatan kuliner Nusantara dengan cita rasa istimewa.
+      </p>
+
+      <a href="menu.html"
+        class="inline-block bg-amber-600 hover:bg-amber-700 px-8 py-3 rounded-full font-bold">
+        Lihat Menu
+      </a>
+
+    </div>
+  </section>
+
+  <!-- MENU FAVORIT -->
+  <section class="py-16 px-5 bg-amber-50">
+
+    <div class="max-w-6xl mx-auto text-center">
+
+      <p class="text-amber-600 font-semibold mb-2">
+        PILIHAN TERBAIK
+      </p>
+
+      <h2 class="text-3xl md:text-4xl font-bold text-amber-950 mb-4">
+        Menu Favorit SAVORA
+      </h2>
+
+      <p class="text-gray-600 mb-10">
+        Nikmati berbagai hidangan lezat pilihan kami.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+          <img src="img/rawon.jpeg"
+            class="w-full h-48 object-cover" alt="rawon">
+          <div class="p-5">
+            <h3 class="font-bold text-lg">Rawon</h3>
+            <p class="text-gray-600 text-sm mt-2">Rawon merupakan makanan khas Jawa Timur berupa sup daging sapi dengan kuah hitam dari kluwek yang memiliki cita rasa gurih dan kaya rempah.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+          <img src="img/ayam taliwang.jpeg"
+            class="w-full h-48 object-cover" alt="ayam taliwang">
+          <div class="p-5">
+            <h3 class="font-bold text-lg">Ayam Taliwang</h3>
+            <p class="text-gray-600 text-sm mt-2">Ayam Taliwang memiliki cita rasa pedas dan gurih dengan bumbu khas Lombok.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+          <img src="img/soto banjar.jpeg"
+            class="w-full h-48 object-cover" alt="soto banjar">
+          <div class="p-5">
+            <h3 class="font-bold text-lg">Soto Banjar</h3>
+            <p class="text-gray-600 text-sm mt-2">Soto Bnjar merupakan khas Kalimatan Selatan berupa sup ayam dengan kuah bening berbumbu rempah,memiliki cita rasa gurih dan segar.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+          <img src="img/kaledo.jpeg"
+            class="w-full h-48 object-cover" alt="kaledo">
+          <div class="p-5">
+            <h3 class="font-bold text-lg">Kaledo</h3>
+            <p class="text-gray-600 text-sm mt-2">Kaledo merupakan khas Sulawesi Tengah berupa Sup daging sapi dengan kuah asam,gurih yang segar.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="menu.html"
+        class="inline-block mt-10 bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full font-bold">
+        Lihat Semua Menu → 
+      </a>
+
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="py-14 md:py-20 px-5">
+
+    <div class="max-w-6xl mx-auto text-center">
+
+      <h2 class="text-3xl md:text-4xl font-bold text-amber-950 mb-4">
+        Kenapa Memilih SAVORA?
+      </h2>
+
+      <p class="text-gray-600 max-w-2xl mx-auto mb-10">
+        Kami menghadirkan makanan lezat dengan bahan berkualitas
+        dan cita rasa khas Indonesia.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white p-7 rounded-xl shadow">
+          <h3 class="text-xl font-bold mb-3">Bahan Berkualitas</h3>
+          <p>Menggunakan bahan segar dan pilihan terbaik.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-xl shadow">
+          <h3 class="text-xl font-bold mb-3">Rasa Nusantara</h3>
+          <p>Menghadirkan berbagai makanan khas Indonesia.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-xl shadow sm:col-span-2 lg:col-span-1">
+          <h3 class="text-xl font-bold mb-3">Harga Terjangkau</h3>
+          <p>Makanan lezat dengan harga bersahabat.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="py-16 px-5 bg-white">
+
+    <div class="max-w-6xl mx-auto text-center">
+
+      <h2 class="text-3xl md:text-4xl font-bold text-amber-950 mb-4">
+        Testimoni tentang SAVORA Nusantara
+      </h2>
+
+      <p class="text-gray-600 mb-10">
+        Pengalaman menikmati hidangan bersama SAVORA.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="bg-amber-50 p-7 rounded-xl shadow">
+          <p class="text-yellow-500 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-700 italic">
+            "Makanannya enak, bumbunya terasa dan porsinya memuaskan."
+          </p>
+          <h3 class="font-bold text-amber-950 mt-5">
+            Zalfa 
+          </h3>
+        </div>
+
+        <div class="bg-amber-50 p-7 rounded-xl shadow">
+          <p class="text-yellow-500 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-700 italic">
+            "Tempat yang cocok untuk makan bersama keluarga."
+          </p>
+          <h3 class="font-bold text-amber-950 mt-5">
+            Erwin Nurdiyangsah
+          </h3>
+        </div>
+
+        <div class="bg-amber-50 p-7 rounded-xl shadow">
+          <p class="text-yellow-500 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-700 italic">
+            "Pilihan menu Nusantaranya beragam dan menarik."
+          </p>
+          <h3 class="font-bold text-amber-950 mt-5">
+            Agus Sugiono
+          </h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INFORMASI TOKO -->
+  <section class="bg-amber-100 py-12 px-5">
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-10">
+
+      <!-- ALAMAT TOKO -->
+      <div>
+        <h2 class="text-2xl font-bold text-amber-950 mb-4">
+          Alamat Kami
+        </h2>
+
+        <p class="text-gray-700 leading-relaxed">
+          Jl. Merdeka No. 25,<br>
+          Bandung, Jawa Barat, Indonesia.
+        </p>
+
+        <p class="mt-3 text-gray-700">
+          <strong>Jam Operasional:</strong><br>
+          Senin - Minggu: 10.00 - 22.00 WIB
+        </p>
+      </div>
+
+      <!-- MEDIA SOSIAL -->
+      <div>
+        <h2 class="text-2xl font-bold text-amber-950 mb-4">
+          Media Sosial
+        </h2>
+
+        <div class="flex flex-col gap-3">
+
+          <a href="https://www.instagram.com/"
+            target="_blank"
+            class="text-gray-700 hover:text-amber-700">
+            Instagram: @savora.restaurant
+          </a>
+
+          <a href="https://www.facebook.com/"
+            target="_blank"
+            class="text-gray-700 hover:text-amber-700">
+            Facebook: SAVORA Restaurant
+          </a>
+
+          <a href="https://www.tiktok.com/"
+            target="_blank"
+            class="text-gray-700 hover:text-amber-700">
+            TikTok: @savora.restaurant
+          </a>
+
+          <a href="https://wa.me/6281234567890"
+            target="_blank"
+            class="text-gray-700 hover:text-amber-700">
+            WhatsApp: 0812-3456-7890
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-amber-950 text-white text-center p-6">
+    <p>&copy; 2026 SAVORA. Cita Rasa Nusantara.</p>
+  </footer>
+
+</body>
+</html>
